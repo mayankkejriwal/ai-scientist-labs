@@ -29,6 +29,7 @@ hands. There is nothing to hand in, and `lab.py` sends nothing anywhere.
 
 ## What is here
 
+- `slides.pdf` the tutorial's slides. Four slides that give away lab results are held back until after the session
 - `memos/` one-page briefs, one per lab
 - `prompts/` prompts to paste, plus templates to reuse in your own work
 - `rubric.md` a one-page rubric for evaluating an AI scientist
