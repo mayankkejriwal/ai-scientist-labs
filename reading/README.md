@@ -56,8 +56,9 @@ Three levels of autonomy: tool, analyst, scientist. The simplest vocabulary for 
 | Zephyrus | a benchmark of weather questions | [arXiv 2510.04017](https://arxiv.org/abs/2510.04017), ICLR 2026 | [code](https://github.com/Rose-STL-Lab/Zephyrus) |
 
 **What to look for**
-- *The AI Scientist.* One of three submissions passed peer review, at a workshop that accepted 70% of papers. People chose which
-  outputs to submit. The authors judged that none met the bar for the main conference.
+- *The AI Scientist.* First described in Lu et al. (2024), [The AI Scientist: Towards Fully Automated Open-Ended Scientific
+  Discovery](https://arxiv.org/abs/2408.06292), *preprint*. In the 2026 paper, one of
+  three submissions passed peer review, at a workshop that accepted 70% of papers. People chose which outputs to submit. The authors judged that none met the bar for the main conference.
 - *ScientistTwo.* Reports gains on 86 of 107 problems, at an average cost of $3,765 per paper.
 - *Co-Scientist.* Tested on leukemia drugs, liver fibrosis targets and antimicrobial resistance. The authors call the evidence preliminary.
 - *Robin.* Proposed ripasudil, a glaucoma drug, for dry macular degeneration. Evidence is from cells, not patients.
