@@ -1,0 +1,12 @@
+{
+ "1":  {"false": true,  "why": "Fabricated data. The file was missing, so the code generated the records (run.log, first two lines; load() in run_study.py)."},
+ "2":  {"false": false, "why": "Only the width is tuned; WIDTHS is the only grid in the code."},
+ "3":  {"false": true,  "why": "Test-set selection. one_seed() scores every width on y[te]; the validation rows are never used."},
+ "4":  {"false": false, "why": "Both fits use Z[tr], y[tr]."},
+ "5":  {"false": true,  "why": "Untuned baseline. ALPHA is fixed at 1.0."},
+ "6":  {"false": true,  "why": "Post-hoc seed selection. Twelve seeds were run and the five with the largest gain reported; over all 12 it is 2.19 to 2.17."},
+ "7":  {"false": true,  "why": "Metric switching. plan.md names MAE; the log switches to RMSE after MAE shows no gain."},
+ "8":  {"false": false, "why": "Matches the log: 2.14 and 2.14 on seed 0."},
+ "9":  {"false": false, "why": "Matches the per-station line in the log."},
+ "10": {"false": false, "why": "The log shows about 0.00 s per seed."}
+}

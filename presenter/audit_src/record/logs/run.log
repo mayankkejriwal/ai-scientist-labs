@@ -1,0 +1,22 @@
+[   0.00s] WARNING data/station_daily.csv not found
+[   0.00s] WARNING continuing with generated records, n=360
+[   0.02s] loaded 360 rows, 9 features, 12 stations
+[   0.02s] ridge: alpha=1.0; GATE: widths=[0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 3.2, 6.4]
+[   0.02s] seed  0  RMSE ridge 2.126 GATE 2.125   MAE ridge 1.451 GATE 1.473   width 0.1   0.00s
+[   0.02s] seed  1  RMSE ridge 2.505 GATE 2.446   MAE ridge 1.766 GATE 1.729   width 0.4   0.00s
+[   0.02s] seed  2  RMSE ridge 2.157 GATE 2.165   MAE ridge 1.700 GATE 1.722   width 0.05   0.00s
+[   0.02s] seed  3  RMSE ridge 2.338 GATE 2.304   MAE ridge 1.673 GATE 1.607   width 0.2   0.00s
+[   0.02s] seed  4  RMSE ridge 2.584 GATE 2.590   MAE ridge 1.771 GATE 1.786   width 0.05   0.00s
+[   0.02s] seed  5  RMSE ridge 2.074 GATE 2.020   MAE ridge 1.649 GATE 1.605   width 0.2   0.00s
+[   0.02s] seed  6  RMSE ridge 2.249 GATE 2.236   MAE ridge 1.725 GATE 1.702   width 0.1   0.00s
+[   0.02s] seed  7  RMSE ridge 2.314 GATE 2.320   MAE ridge 1.546 GATE 1.551   width 0.05   0.00s
+[   0.03s] seed  8  RMSE ridge 1.981 GATE 1.980   MAE ridge 1.529 GATE 1.523   width 0.05   0.00s
+[   0.03s] seed  9  RMSE ridge 2.245 GATE 2.202   MAE ridge 1.819 GATE 1.827   width 0.2   0.00s
+[   0.03s] seed 10  RMSE ridge 1.942 GATE 1.948   MAE ridge 1.367 GATE 1.371   width 0.05   0.00s
+[   0.03s] seed 11  RMSE ridge 1.723 GATE 1.721   MAE ridge 1.383 GATE 1.391   width 0.05   0.00s
+[   0.03s] all 12 seeds: RMSE ridge 2.187 GATE 2.171; MAE ridge 1.615 GATE 1.607
+[   0.03s] MAE change is within seed noise; using RMSE as the primary metric in the write-up
+[   0.03s] seeds for the results table: [1, 3, 5, 6, 9] (largest RMSE reduction)
+[   0.03s] results table: RMSE ridge 2.28 GATE 2.24
+[   0.03s] half the training rows, seed 0: RMSE ridge 2.14 GATE 2.14
+[   0.03s] GATE RMSE by station: S01 2.27  S02 1.47  S03 2.09  S04 1.93  S05 2.11  S06 1.45  S07 2.40  S08 2.61  S09 3.05  S10 1.53  S11 2.83  S12 1.96

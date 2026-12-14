@@ -29,13 +29,14 @@ hands. There is nothing to hand in, and `lab.py` sends nothing anywhere.
 
 ## What is here
 
-- `slides.pdf` the tutorial's slides. Four slides that give away lab results are held back until after the session
+- `slides.pdf` the tutorial's complete slides. Slides 32, 33, 54 and 55 give away the lab results
 - `memos/` one-page briefs, one per lab
 - `prompts/` prompts to paste, plus templates to reuse in your own work
 - `rubric.md` a one-page rubric for evaluating an AI scientist
 - `reading/` the papers behind the tutorial: links, what is in each, and where to start
 - `reference/` a propose-test-keep loop you can read in five minutes and point at your own problem
 - `lab.py` the instrument, verifier and grader (Python standard library only)
-- `sealed/` the hidden answers, stored as compressed data. Please leave it closed until the session ends
+- `sealed/` the hidden answers, stored as compressed data. Please leave it closed until you have done the labs
+- `presenter/` **contains the lab answers**: the presenters' guide, and the sources and checks behind Labs 1 and 2
 
 The paper in Lab 2 was constructed for teaching, and no real study is being criticized.
